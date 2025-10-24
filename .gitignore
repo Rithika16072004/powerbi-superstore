@@ -1,0 +1,8 @@
+# Power BI
+*.pbix.user
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Node / Python / etc
+.env
